@@ -1,0 +1,10 @@
+{
+  "name": "w0010-trail-outfitter-guide",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Design stock outdoor outfitter scaffold with gear catalog, trail guides, packing checklists, and journal.",
+  "scripts": {
+    "serve": "python3 -m http.server 4319 --bind 127.0.0.1"
+  },
+  "author": "gtkrshnaaa"
+}
