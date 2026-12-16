@@ -108,4 +108,5 @@ w0010-trail-outfitter-guide/
 
 ## Design Direction
 
-Editorial monochrome: canvas `#fafaf9`, accent `#171717`, primary button `#171717`. Display headings use `'Newsreader', Georgia, 'Times New Roman', serif` and interface copy uses `'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif`.
+Expedition field manual: topographic contour background, clipped signal-orange buttons, heavy borders with offset ink shadows, split spec-sheet catalog cards, dashed rule prose, and clipboard drawer. Bespoke stylesheet: `src/styles/site.css`.
+
