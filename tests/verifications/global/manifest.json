@@ -1,0 +1,26 @@
+{
+  "schema": "verification-global-manifest/v2",
+  "status": "verified",
+  "score": 100,
+  "updated_at": "2026-12-16T10:13:28.806869Z",
+  "project": "Ridgeway Trail Outfitters",
+  "packages": [
+    {
+      "id": "task-002-trail-outfitter-guide",
+      "path": "tasks/task-002-trail-outfitter-guide",
+      "revision": 1,
+      "score": 100,
+      "evidence": "18/18",
+      "seal": "bcfa14b70bd6c662666d0f58c8cf0e200d18998610c6469844c5520406f585f5"
+    }
+  ],
+  "totals": {
+    "sealed_packages": 1,
+    "packages_at_100": 1,
+    "evidence_passed": 18,
+    "tests_passed": 11,
+    "tests_total": 11,
+    "accessibility_violations": 0
+  },
+  "seal": "c380ea6fb2afd6074ec83fb2f3e54b19dc75b8b9856831dcb5627f673ca4b96e"
+}
