@@ -17,9 +17,13 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
-    <link rel="stylesheet" href="src/styles/components.css" />
+    <link rel="stylesheet" href="src/styles/layout.css" />
+    <link rel="stylesheet" href="src/styles/catalog.css" />
+    <link rel="stylesheet" href="src/styles/detail.css" />
+    <link rel="stylesheet" href="src/styles/overlay.css" />
+    <link rel="stylesheet" href="src/styles/info.css" />
   </head>
-  <body data-page="trails">
+  <body data-page="trails" data-nav="trails">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
@@ -27,48 +31,47 @@
       <section class="page-hero">
         <p class="eyebrow">Field guides</p>
         <h1>Routes with honest effort notes.</h1>
-        <p class="lede">Trail guide template for distance, ascent, season, water, and gear notes.</p>
+        <p class="lede">Short local routes we walk regularly. Distances are round trip from the shop unless noted.</p>
       </section>
-
-      <section class="section" aria-labelledby="modules-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Template scaffold</p>
-            <h2 id="modules-title">Modules waiting for implementation.</h2>
-          </div>
+      <section class="section info-section" aria-label="Trails">
+        <div class="info-block">
+          <h2>Old Quarry Loop</h2>
+          <p>A rocky loop with a short steep climb and wide valley views.</p>
+          <div class="info-cards"><article class="info-card"><h3>Distance</h3><p>7.2 km, 2.5 to 3 hours</p></article><article class="info-card"><h3>Ascent</h3><p>310 m, uneven steps near the top</p></article><article class="info-card"><h3>Water</h3><p>No reliable water. Carry at least 1.5 litres.</p></article></div>
         </div>
-        <div class="scaffold-grid">
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">01</span>
-            <h3>Trail cards</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">02</span>
-            <h3>Difficulty filters</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">03</span>
-            <h3>Route detail placeholder</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
+        <div class="info-block">
+          <h2>Ridge Meadow Walk</h2>
+          <p>A gentle meadow route with open views and good benches.</p>
+          <div class="info-cards"><article class="info-card"><h3>Distance</h3><p>5.4 km, 1.5 to 2 hours</p></article><article class="info-card"><h3>Ascent</h3><p>120 m, wide path throughout</p></article><article class="info-card"><h3>Water</h3><p>Tap at the trailhead car park.</p></article></div>
         </div>
-      </section>
-
-      <section class="section" aria-label="Scaffold note">
-        <div class="callout">
-          <p><strong>Scaffold template only.</strong> Product requirements live in <code>docs/prd.md</code>. Content, data, interactions, and tests are planned for later tasks.</p>
-          <a class="btn" href="index.html">Back to home</a>
+        <div class="info-block">
+          <h2>Pine Ridge Overnight</h2>
+          <p>A longer walk to a basic hut with bunks and a wood stove.</p>
+          <div class="info-cards"><article class="info-card"><h3>Distance</h3><p>14 km one way, 5 to 6 hours</p></article><article class="info-card"><h3>Ascent</h3><p>620 m, rocky in the last hour</p></article><article class="info-card"><h3>Water</h3><p>Stream crossing at 8 km, treat before drinking.</p></article></div>
         </div>
       </section>
     </main>
 
     <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
     <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
     <script src="src/components/header.js" defer></script>
     <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
     <script src="src/main.js" defer></script>
   </body>
 </html>

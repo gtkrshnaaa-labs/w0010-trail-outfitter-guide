@@ -3,7 +3,7 @@
 - Repository: `w0010-trail-outfitter-guide`
 - Concept: Outdoor outfitter and trail guide
 - Owner: gtkrshnaaa
-- Status: Scaffold template
+- Status: Implemented (v1)
 - Design direction: Editorial monochrome
 
 ## 1. Product Summary
@@ -69,3 +69,6 @@ Editorial monochrome theme on a warm white canvas, ink black type, stone gray su
 
 ## 13. Scaffold Status
 This repo contains the PRD, themed shell, placeholder routes, Docker config, and lifecycle scripts. Gear data, trail content, interactions, and tests come later.
+
+## 14. Implementation Status
+All PRD routes, data models, interactions, Three.js item renders, automated Playwright checks, and verification evidence are implemented in v1.

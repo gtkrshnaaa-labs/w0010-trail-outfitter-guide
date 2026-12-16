@@ -17,9 +17,13 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
-    <link rel="stylesheet" href="src/styles/components.css" />
+    <link rel="stylesheet" href="src/styles/layout.css" />
+    <link rel="stylesheet" href="src/styles/catalog.css" />
+    <link rel="stylesheet" href="src/styles/detail.css" />
+    <link rel="stylesheet" href="src/styles/overlay.css" />
+    <link rel="stylesheet" href="src/styles/info.css" />
   </head>
-  <body data-page="packing">
+  <body data-page="packing" data-nav="packing">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
@@ -27,48 +31,50 @@
       <section class="page-hero">
         <p class="eyebrow">Checklists</p>
         <h1>Lists for day hikes and overnights.</h1>
-        <p class="lede">Checklist template for interactive packing lists with progress and reset.</p>
+        <p class="lede">Tick items off as you pack. Your checklist stays in this browser so you can come back to it before the next trip.</p>
       </section>
-
-      <section class="section" aria-labelledby="modules-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Template scaffold</p>
-            <h2 id="modules-title">Modules waiting for implementation.</h2>
+      <section class="section info-section" aria-label="Packing">
+        <div class="checklist" data-checklist="packing" data-status-label="items packed">
+          <div class="checklist__head">
+            <h2>Day hike packing list</h2>
+            <p class="checklist__status" data-check-status></p>
+          </div>
+          <div class="checklist__groups"><div class="checklist__group"><h3>Carried on the trail</h3><div class="checklist__items"><label class="checklist__item"><input type="checkbox" data-check-id="g0-i0" /><span>Water, 1.5 to 2 litres</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g0-i1" /><span>Map and route notes</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g0-i2" /><span>Rain shell</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g0-i3" /><span>Warm layer</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g0-i4" /><span>Hat and gloves</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g0-i5" /><span>Lunch and snacks</span></label></div></div><div class="checklist__group"><h3>Safety and repair</h3><div class="checklist__items"><label class="checklist__item"><input type="checkbox" data-check-id="g1-i0" /><span>Head torch</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g1-i1" /><span>Small first aid kit</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g1-i2" /><span>Whistle</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g1-i3" /><span>Repair tape</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g1-i4" /><span>Emergency blanket</span></label></div></div><div class="checklist__group"><h3>Optional comfort</h3><div class="checklist__items"><label class="checklist__item"><input type="checkbox" data-check-id="g2-i0" /><span>Insulated flask</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g2-i1" /><span>Camp mug</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g2-i2" /><span>Camera</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g2-i3" /><span>Sit pad</span></label></div></div></div>
+          <div class="checklist__actions">
+            <button type="button" class="btn btn--soft btn--sm" data-check-reset>Reset checklist</button>
           </div>
         </div>
-        <div class="scaffold-grid">
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">01</span>
-            <h3>Checklist groups</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">02</span>
-            <h3>Weight summary</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">03</span>
-            <h3>Reset action</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
+        <div class="info-block">
+          <h2>Before you leave</h2>
+          <p>Share your route and expected return time with someone at home. Check the weather at the trailhead, not just in town.</p>
         </div>
-      </section>
-
-      <section class="section" aria-label="Scaffold note">
-        <div class="callout">
-          <p><strong>Scaffold template only.</strong> Product requirements live in <code>docs/prd.md</code>. Content, data, interactions, and tests are planned for later tasks.</p>
-          <a class="btn" href="index.html">Back to home</a>
+        <div class="info-block">
+          <h2>Pack weight</h2>
+          <p>A comfortable day pack usually sits under six kilograms. If it feels heavy, take out duplicates and repack the heaviest items close to your back.</p>
         </div>
       </section>
     </main>
 
     <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
     <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
     <script src="src/components/header.js" defer></script>
     <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
     <script src="src/main.js" defer></script>
   </body>
 </html>
