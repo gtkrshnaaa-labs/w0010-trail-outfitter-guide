@@ -26,16 +26,16 @@
     "title": "Ridgeway Trail Outfitters complete site from PRD",
     "summary": "Design stock outdoor outfitter scaffold with gear catalog, trail guides, packing checklists, and journal.",
     "status": "verified",
-    "revision": 1,
-    "created_at": "2026-12-16T10:13:25.774976Z",
-    "sealed_at": "2026-12-16T10:13:25.774976Z"
+    "revision": 2,
+    "created_at": "2026-12-16T11:46:41.766090Z",
+    "sealed_at": "2026-12-16T11:46:41.766090Z"
   },
   "project": {
     "name": "Ridgeway Trail Outfitters",
     "path": "w0010-trail-outfitter-guide",
     "branch": "devv",
-    "commit": "44f7b789c3d1464b520bd6f37ce944e4fb5ec155",
-    "task_file": "tasks/002-implement-site-from-prd.md"
+    "commit": "1e865cb709bd0fe844b0981f5d155750ff209c20",
+    "task_file": "tasks/003-unique-original-redesign.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "95d3cdcc85de85a9f240417e55bb3a65823e1338ae3b249f06525520615981af",
-      "bytes": 300694
+      "sha256": "e54995816f7bf3b54c4ad39c9b286d056ca43d64ecd319594bacb8fb53a06303",
+      "bytes": 345931
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "24ea5e8ce7714a84a5737ff14a787387d898ce1cd7bf82239785141637305db3",
-      "bytes": 210084
+      "sha256": "31790f40530f85368ed911d889584ac4bfab57ab20f89d012d8d53594c9eec07",
+      "bytes": 240164
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/gear.html",
       "feature": "catalog",
@@ -130,13 +130,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "6d026f9eb9150d6414e59602a85fef6ff0187411bbdd314895884c697cd1e4d3",
-      "bytes": 209309
+      "sha256": "aaa63495364a78b3a15994920076954fc181426fd059a8d0c38940cb4f2c1995",
+      "bytes": 243556
     },
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-001/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/gear.html",
       "feature": "catalog",
@@ -150,13 +150,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "735995c687e4e24c8f1af597200ca75566510062df009569741ca03c6281b80f",
-      "bytes": 164189
+      "sha256": "5ea1956ceab4d0e7a4a0666105d7f711968655cf2f25a172397bdf5f46f5546d",
+      "bytes": 174335
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-001/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/gear.html",
       "feature": "search",
@@ -170,13 +170,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "97a31864cc47c6f4f399582f4f6bc86900ced45e767fe4ee9f431760bda6b497",
-      "bytes": 98616
+      "sha256": "16d6e85b3fac1bcf84cb8603f885293106404624d9f2bcb36814e208052589dc",
+      "bytes": 117229
     },
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-001/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/gear.html",
       "feature": "filter",
@@ -190,13 +190,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "660da08d4851b7515380fa5d07dcc486b88b49d0f7804dec410ac938bac096db",
-      "bytes": 144793
+      "sha256": "98383ae264d1f1e998e43a4ff5b0cb72da9e50637decaa3fddfab5fdfa4290bc",
+      "bytes": 174757
     },
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-001/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/gear.html",
       "feature": "search",
@@ -210,13 +210,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "7c50c44bbdde945a4cd9169089a53ff29b0c2e085da271cc2e1edc99f700e912",
-      "bytes": 93551
+      "sha256": "3f836f22cc5d46c044d9d2d361b6442c665efd10699c891ce72bea33b98e4564",
+      "bytes": 124504
     },
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-001/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/gear.html",
       "feature": "quick look dialog",
@@ -230,13 +230,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "fdb5b1efe235337665c90750f168cf41f0329e0edfa37083fbcdb79afa8731cb",
-      "bytes": 59189
+      "sha256": "ede1d6728e5108e8346943eca25a0130f89c530661ac5ac8a1f8b93aeb6cd9ed",
+      "bytes": 86664
     },
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/gear.html",
       "feature": "tray drawer",
@@ -250,13 +250,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "9a804c49ee6a77353b44bc85959a90a18a38533193aa5fd3400ebf7ed06cf9a4",
-      "bytes": 52758
+      "sha256": "c966abe2548a77214721cb02b2f9785c6be272081cb5e931d4df6f245a8b8063",
+      "bytes": 81186
     },
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/gear.html",
       "feature": "tray drawer",
@@ -270,13 +270,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "3da147a1ce27e04afe42541d6118ccd9a9a179bffd5914dda97a6f01dbfcd2c7",
-      "bytes": 51418
+      "sha256": "bf52ebdf433543192a3002e29f4b6552e22a5ef151b46168116c50e6284cee62",
+      "bytes": 80241
     },
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-001/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/gear.html",
       "feature": "favorites",
@@ -290,13 +290,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "76f227b3deff33e40a08a4ba953c33792a7f36549461cff5b001e93e799420da",
-      "bytes": 210956
+      "sha256": "891684bdfdd4b537b9f5869cfed94dbd6528da1050bc80ae5c8798a93c708428",
+      "bytes": 247208
     },
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-001/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/gear/daypack-24l.html",
       "feature": "item detail",
@@ -310,13 +310,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a141b79c66650c8dc4381330837c3b14bc78aef0697b5a57a354d5f98ebbd97b",
-      "bytes": 185454
+      "sha256": "b5b1a7a9c274879fbdde8b1ebe3e6da46757c53c78d252f2caff41098278ca16",
+      "bytes": 222754
     },
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-001/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/gear/daypack-24l.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "1360e66273b630a507d02f1a50fd488844583f91b9bd6735b4d878387b604a78",
-      "bytes": 140164
+      "sha256": "006e6ad2b137a3c7206b49a2bbc81e1f5f72813df565843fd0bab3fb42815b52",
+      "bytes": 166881
     },
     {
       "id": "journal-index",
       "file": "14-journal-index.jpg",
-      "relativePath": "screenshots/run-001/14-journal-index.jpg",
+      "relativePath": "screenshots/run-002/14-journal-index.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -350,13 +350,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a6f795859f2ab57cc4fa806d6004f38725c8479506a9dd3a1b499897deaad6a8",
-      "bytes": 165954
+      "sha256": "73ceb89a7c6336a689a8e830555e9cf23b7f6d1635e2bc3decf053f18af330f7",
+      "bytes": 179986
     },
     {
       "id": "journal-post",
       "file": "15-journal-post.jpg",
-      "relativePath": "screenshots/run-001/15-journal-post.jpg",
+      "relativePath": "screenshots/run-002/15-journal-post.jpg",
       "state": "desktop",
       "page": "/pages/journal/testing-a-daypack-for-a-year.html",
       "feature": "journal article",
@@ -370,13 +370,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8eee1c7d671c364f70069b18a48dcbdad5a24ebc3c8c0aebcee2c679019f950a",
-      "bytes": 114569
+      "sha256": "67a16beb5a011c46caa4cd5042998d9de1809ac64c776bc592e201d3ca6478c9",
+      "bytes": 127343
     },
     {
       "id": "trails-desktop",
       "file": "16-trails-desktop.jpg",
-      "relativePath": "screenshots/run-001/16-trails-desktop.jpg",
+      "relativePath": "screenshots/run-002/16-trails-desktop.jpg",
       "state": "desktop",
       "page": "/pages/trails.html",
       "feature": "trails",
@@ -390,13 +390,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "4df1ddf5f26a27ffc015fd6c573b61d9cb0a3313afcc2101fa44bc1ce2c429e5",
-      "bytes": 120133
+      "sha256": "cf3b15940f0cdd13f3af78b696e47be1c0eeb156d7c80faa92294282155be5b1",
+      "bytes": 151658
     },
     {
       "id": "packing-desktop",
       "file": "17-packing-desktop.jpg",
-      "relativePath": "screenshots/run-001/17-packing-desktop.jpg",
+      "relativePath": "screenshots/run-002/17-packing-desktop.jpg",
       "state": "desktop",
       "page": "/pages/packing.html",
       "feature": "packing",
@@ -410,13 +410,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f1b1e208448798b757b360202e31ccf304e3dc95c2c946a5d41ff9c4f1f43795",
-      "bytes": 132214
+      "sha256": "f0645e0322a4427243e1439393fc8ce3e23e5949e8387b941ff806d3994fb878",
+      "bytes": 167309
     },
     {
       "id": "packing-checked",
       "file": "18-packing-checked.jpg",
-      "relativePath": "screenshots/run-001/18-packing-checked.jpg",
+      "relativePath": "screenshots/run-002/18-packing-checked.jpg",
       "state": "checklist checked",
       "page": "/pages/packing.html",
       "feature": "checklist",
@@ -430,20 +430,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "13b0f72ca3d16d5b30e4d58e72c3ade28168ea04b19608813af2aa88dcc99273",
-      "bytes": 132459
+      "sha256": "75c520fca842fdc503782ec637ef907223c16ae7311aa15fb0f03e0e2ccc7a52",
+      "bytes": 167413
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T10:13:25.774976Z",
-    "markdownSha256": "5a6adc3cbde8cef9df97b1c4159572c9d46a0d8f7e86ee9506547592f2f5d7cc",
-    "pdfSha256": "5d957c45b9d60e68821dcd7f4fce2ad42dc029208cd00600ebec6df151c9a0ed",
-    "seal": "bcfa14b70bd6c662666d0f58c8cf0e200d18998610c6469844c5520406f585f5"
+    "runAt": "2026-12-16T11:46:41.766090Z",
+    "markdownSha256": "34aef398ad10dd36759ce46a81fd29664fb4ed2149a328767bfc2483843e1d76",
+    "pdfSha256": "e9f1c00b317a9b837b49c3cac0b039eeada06e0b88d8cd9fbc4d6466ab231267",
+    "seal": "ce07aa8a9f956523723a21641efa8db33e951d425f48c15467da7759ccd7a87f"
   },
   "summary": {
     "total": 18,
@@ -462,11 +462,19 @@
       "runId": "run-001",
       "date": "2026-12-16T10:13:25.774976Z",
       "summary": "Initial sealed verification package with 18 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-16T11:46:41.766090Z",
+      "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 18 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "bcfa14b70bd6c662666d0f58c8cf0e200d18998610c6469844c5520406f585f5",
+    "digest": "ce07aa8a9f956523723a21641efa8db33e951d425f48c15467da7759ccd7a87f",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }
